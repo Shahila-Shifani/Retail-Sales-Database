@@ -1,0 +1,24 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local database and credentials
+*.env
+.env
+*.log
+*.sqlite
+*.db
+
+# MySQL Workbench local files
+*.mwb.bak
+
+# Exports and dumps (keep the scripts in sql/ as the source of truth)
+*.dump
+backup/
